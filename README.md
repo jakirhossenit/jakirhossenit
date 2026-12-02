@@ -67,7 +67,7 @@ My repositories will include practical labs, technical documentation, configurat
 
 I am interested in connecting with IT professionals, infrastructure engineers, recruiters, and organizations working in networking, systems administration, data centers, and cloud infrastructure.
 
-**Email:** jakirhossenit@gmail.com
+**Email:** jakirhossenconnect@gmail.com
 
 **Location:** Dhaka, Bangladesh
 

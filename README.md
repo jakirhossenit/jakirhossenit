@@ -1,4 +1,4 @@
-## # Hi, I'm Jakir Hossen
+## Hi, I'm Jakir Hossen
 
 ### Network & Systems Administrator | Network Infrastructure | Data Center Operations
 

@@ -1,79 +1,130 @@
-## # Hi, I'm Jakir Hossen 👋
+## # Hi, I'm Jakir Hossen
 
-### Network & Systems Administrator | IT Infrastructure Professional
+### Network & Systems Administrator | Network Infrastructure | Data Center Operations
 
-I am an IT Infrastructure and Network Administration professional with 19+ years of experience in enterprise networking, data center operations, system administration, virtualization, and infrastructure support.
+I am an IT infrastructure professional with 20+ years of experience in network administration, system administration, and data center operations.
 
-My professional focus is on designing, implementing, maintaining, and troubleshooting reliable IT infrastructure across enterprise and data center environments.
+Throughout my career, I have worked with enterprise network infrastructure, routing and switching, firewalls, virtualization platforms, physical servers, and Windows and Linux environments.
 
-### 👨‍💻 About Me
+My primary focus is keeping IT infrastructure stable, secure, and reliable through practical troubleshooting, proper configuration, and clear technical documentation.
 
-- 19+ years of professional IT experience.
-- Hands-on experience in enterprise networking and data center operations.
-- Experienced with Cisco, MikroTik, Juniper, and enterprise network infrastructure.
-- Working knowledge of Linux and Windows Server administration.
-- Experienced in VMware virtualization and infrastructure management.
-- AWS cloud learning and practical implementation.
-- Interested in automation, infrastructure as code, and modern cloud technologies.
-
-### 🛠️ Technical Skills
-
-**Networking**
-- Cisco Routing & Switching
-- Enterprise LAN/WAN
-- VLAN, STP, HSRP, Routing
-- VPN, Firewall, Network Security
-- MikroTik and Juniper
-
-**System Administration**
-- Linux (RHEL, Ubuntu, CentOS)
-- Windows Server
-- Active Directory, DNS, DHCP, Group Policy
-
-**Virtualization & Data Center**
-- VMware ESXi and vCenter
-- Server and Storage Administration
-- RAID and Backup Management
-- Data Center Infrastructure Operations
-
-**Cloud & Automation**
-- Amazon Web Services (AWS)
-- Terraform
-- Ansible
-- Infrastructure Automation
-
-### 🎓 Certifications
-
-- Cisco CCNA
-- Cisco CCNP (Routing & Switching)
-- Red Hat RHCSA
-- Red Hat RHCE
-- AWS Certification
-
-### 🚀 What I'm Working On
-
-- Building practical enterprise networking labs.
-- Documenting Linux and Windows Server administration.
-- Developing network troubleshooting and automation scripts.
-- Exploring AWS cloud infrastructure.
-- Practicing Terraform and Ansible.
-- Creating reusable technical documentation and deployment guides.
-
-### 📂 Featured Work
-
-My repositories will include practical labs, technical documentation, configuration examples, automation scripts, and infrastructure projects based on hands-on learning and professional experience.
-
-### 🤝 Let's Connect
-
-I am interested in connecting with IT professionals, infrastructure engineers, recruiters, and organizations working in networking, systems administration, data centers, and cloud infrastructure.
-
-**Email:** jakirhossenconnect@gmail.com
-
-**Location:** Dhaka, Bangladesh
+I also enjoy working on hands-on labs and exploring technologies that can improve infrastructure management and operational efficiency.
 
 ---
 
-*Building reliable infrastructure through practical experience, continuous learning, and technical problem-solving.*
+## Professional Focus
+
+- Network Administration and Troubleshooting
+- Cisco Routing and Switching
+- MikroTik RouterOS
+- Firewall and VPN Administration
+- Linux and Windows Server Administration
+- VMware vSphere and Proxmox VE
+- Data Center Infrastructure Operations
+- Network Design and Documentation
+- Server Monitoring and Backup Management
+
+## Technical Skills
+
+**Networking**
+- Cisco Routers and Switches
+- VLAN, Inter-VLAN Routing, OSPF and Static Routing
+- MikroTik RouterOS
+- Cisco ASA / Firepower
+- VPN, NAT, ACL and Firewall Policies
+- Network Troubleshooting and Monitoring
+
+**Systems Administration**
+- Ubuntu Server
+- Red Hat Enterprise Linux / CentOS
+- Windows Server
+- Active Directory and Group Policy
+- DNS, DHCP and File Services
+- NGINX and Web Server Administration
+
+**Virtualization & Infrastructure**
+- VMware ESXi and vCenter
+- Proxmox VE
+- Dell EMC, HPE and Supermicro Servers
+- Enterprise Storage and RAID
+- Backup and Recovery Operations
+
+**Cloud & Automation — Currently Developing**
+- Amazon Web Services (AWS)
+- Git and GitHub
+- Bash and PowerShell
+- Ansible
+- Terraform
+
+---
+
+## Certifications
+
+- Cisco Certified Network Associate (CCNA)
+- Cisco Certified Network Professional (CCNP) – Routing and Switching
+- Red Hat Certified System Administrator (RHCSA)
+- Red Hat Certified Engineer (RHCE)
+- AWS Certification – [Add exact certification name]
+
+---
+
+## What I Am Working On
+
+I believe practical experience and continuous learning go hand in hand.
+
+Currently, I am focusing on:
+
+- Building and documenting network engineering labs.
+- Improving Linux and Windows server administration skills.
+- Working with virtualization and infrastructure monitoring.
+- Developing AWS cloud infrastructure knowledge.
+- Learning Git, Ansible, and Terraform for infrastructure automation.
+- Documenting practical troubleshooting scenarios and technical solutions.
+
+---
+
+## Technical Projects & Labs
+
+I use this GitHub profile to document practical lab work, configuration examples, infrastructure projects, and technical notes.
+
+Some areas I am developing:
+
+- Network Design and VLAN Configuration
+- Cisco Routing and Switching Labs
+- MikroTik RouterOS Configuration
+- Linux Server Administration
+- Windows Server and Active Directory
+- VMware and Proxmox Virtualization
+- AWS Infrastructure Labs
+- Infrastructure Monitoring and Automation
+
+More projects and documentation will be added as I complete and validate them.
+
+---
+
+## Professional Approach
+
+- Practical and systematic troubleshooting.
+- Focus on stability, security, and reliability.
+- Clear technical documentation.
+- Responsible infrastructure management.
+- Continuous learning and knowledge sharing.
+
+---
+
+## Connect With Me
+
+I am open to professional networking, technical discussions, freelance projects, and remote opportunities related to network and systems administration.
+
+- **LinkedIn:** www.linkedin.com/in/jakir-hossen-81016762
+- **Upwork:** [Add your Upwork profile URL]
+- **Fiverr:** [Add your Fiverr profile URL]
+- **Email:** jakirhossenconnect@gmail.com
+
+---
+
+*Building reliable infrastructure through experience, practical work, and continuous improvement.*
+
 
 <!--
 **jakirhossenit/jakirhossenit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
